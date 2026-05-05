@@ -223,7 +223,7 @@ backend/
 └── .env.example
 
 frontend/
-├── src/App.tsx          # recruiter-friendly dashboard
+├── src/App.tsx          # reviewer-friendly dashboard
 ├── src/api.ts           # typed fetch helpers
 ├── vite.config.ts       # proxies /api to FastAPI
 └── ...
@@ -418,6 +418,8 @@ If the folder grows significantly, I would consider:
 
 The first scaling step would still preserve the current API contract where possible.
 
+For an AI-assisted engineering workflow at larger scale, I would also consider MCP-based tooling around the service. An MCP server could expose safe local actions such as reading `/docs`, checking `/health`, inspecting `/api/sync/last`, and summarizing import warnings for developers. I would keep those tools read-only by default and require human approval for credential changes, destructive commands, or production operations.
+
 ### Reliability and failure handling
 
 Important failure cases:
@@ -475,11 +477,12 @@ schemas.py for API DTOs, main.py for routes, and frontend/src/api.ts for fronten
 
 ---
 
-## Delivery checklist (per Netflix brief)
+## Submission checklist
 
-1. ✅ Public GitHub repository (remember to purge secrets!)
-2. ✅ Email `traceyk@netflix.com` with README link
-3. ✅ Interview readiness: be able to start both terminals + walk through ingestion + UX live
+1. ✅ Public GitHub repository with source code and run documentation.
+2. ✅ Secrets, OAuth tokens, local zips, virtualenvs, and dependencies excluded from GitHub.
+3. ✅ README link ready to share with the review/interview team.
+4. ✅ Interview readiness: be able to start both terminals, show Drive ingestion, open `/docs`, and walk through the codebase.
 
 Suggested git hygiene:
 
