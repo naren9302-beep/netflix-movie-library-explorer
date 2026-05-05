@@ -1,0 +1,72 @@
+:root {
+  --text: #d1d5db;
+  --text-h: #f9fafb;
+  --text-on-accent: #140103;
+  --muted: #9ca3af;
+  --bg: #040404;
+  --card: #111112;
+  --card-muted: #18181b;
+  --field: #0c0c0d;
+  --border: #2b2b30;
+  --accent: #e50914;
+  --accent-strong: #f40612;
+  --accent-soft: #b20710;
+  --accent-border: rgba(229, 9, 20, 0.55);
+
+  --sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --heading: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --mono: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+
+  font: 16px/150% var(--sans);
+  color: var(--text);
+  background: radial-gradient(circle at 10% 20%, rgba(229, 9, 20, 0.12), transparent 45%),
+    radial-gradient(circle at 90% 10%, rgba(59, 130, 246, 0.15), transparent 35%), var(--bg);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  margin: 0 0 0.75rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+h3 {
+  font-size: 1rem;
+  margin: 0 0 0.75rem;
+}
+
+p {
+  margin: 0;
+}
+
+code {
+  font-family: var(--mono);
+}

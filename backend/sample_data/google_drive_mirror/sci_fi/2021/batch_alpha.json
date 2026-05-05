@@ -1,0 +1,14 @@
+[
+  {"title": "Neon Voyagers", "release_year": 2021, "genres": ["Sci-Fi"], "imdb_rating": 8.7},
+  {
+    "title": "The Silent Frequency",
+    "year": "2022",
+    "genre": ["Sci-Fi", "Thriller"],
+    "rating": 7.4
+  },
+  {
+    "archive": [
+      {"Movie Title": "Quantum Drift", "ReleaseYear": 2020, "Genres": "Sci-Fi,Drama", "score": "86"}
+    ]
+  }
+]
